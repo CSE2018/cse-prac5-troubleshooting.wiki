@@ -1,1 +1,1 @@
-@Stopa please fix #1
+Sample wiki page
